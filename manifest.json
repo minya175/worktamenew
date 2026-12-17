@@ -1,0 +1,13 @@
+{
+  "name": "Учёт часов — ПУЛЬСАР 2",
+  "short_name": "Часы 2",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f1ea",
+  "theme_color": "#0a1930",
+  "orientation": "portrait",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
